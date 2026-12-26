@@ -1,46 +1,43 @@
-# Awesome-Global-Contractor-Debit-Card
+![Awesome Global Contractor Debit Card Banner](assets/banner.svg)
 
-## Top Global Contractor Debit Card Ecosystem
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" />
+  <img src="https://img.shields.io/badge/Focus-Global%20Payroll%20%26%20Card%20Issuing-blue?style=flat-square" alt="Focus" />
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 💳 Awesome Global Contractor Debit Card
 
+## 🌍 Top Global Contractor Debit Card Ecosystem
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on Virtual & Physical Card Issuing, Multi-Currency Contractor Spending, Programmable Spend Controls & Double-Entry Card Ledgers*  
+**Curated List of SaaS Products & Open-Source GitHub Projects for Global Contractor Debit Cards, Virtual & Physical Card Issuing, Multi-Currency Spending, Programmable Spend Controls & Double-Entry Card Ledgers**  
 
 **Last updated: December 2026**
 
+This repository tracks notable **SaaS platforms** and **open-source projects** for **Global Contractor Debit Cards**, **cross-border contractor payouts**, and **corporate card issuing infrastructure**. These platforms enable international contractors and distributed teams to receive instant payouts onto physical or virtual debit cards, spend across multiple currencies with interbank FX rates, enforce granular merchant/velocity spend controls, and synchronize card transactions with double-entry accounting ledgers.
 
+**Top SaaS Leaders:** Deel Card, Wise Business, Payoneer Commercial Mastercard, Airwallex Borderless Cards, Revolut Business, Mercury, Brex, Ramp, Rippling Corporate Cards, and Gusto Debit Card.
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Global Contractor Debit Cards**. These platforms enable international contractors and distributed teams to receive instant payouts onto physical or virtual debit cards, spend across multiple currencies with interbank FX rates, enforce granular merchant/velocity spend controls, and synchronize card transactions with accounting ledgers.
-
-
-
-**Examples** include Deel Card, Wise Business, Payoneer, Airwallex, Revolut Business, Mercury, Brex, Ramp, Rippling Corporate Cards, and Gusto Debit Card (the category leaders). 
-
-
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosted card issuing infrastructure, ISO 8583 authorization switches, double-entry financial ledgers, expense reconciliation engines, and programmable payment orchestrators — ideal for fintech engineers, global payroll platforms, and developers building sovereign, vendor-lock-in-free card programs.
-
-
+**Open-Source Emphasis:** Expanded with major active open-source projects for self-hosted card issuing infrastructure, ISO 8583 authorization switches, double-entry financial ledgers, expense reconciliation engines, and programmable payment orchestrators — ideal for fintech engineers, global payroll platforms, and developers building sovereign, vendor-lock-in-free card programs.
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
+## 📑 Table of Contents
 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [🚀 SaaS/Hosted Platforms](#-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
 
-## Table of Contents
+## 📊 Sector Overview & Market Dynamics
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
+- **Estimated Market Size:** The global corporate & contractor card issuing and cross-border B2B spend management market is valued at **~$45B–$60B+ in annual revenue/interchange** (part of a multi-trillion-dollar global B2B card volume), growing at **15%–20%+ CAGR** as remote work and cross-border contracting expand worldwide.
+- **Market Structure (Moderately Fragmented):** The sector is **moderately fragmented** rather than winner-take-all—regional banking licenses, local FX rails, and vertical workflows (HR/EOR-native like Deel/Rippling vs. spend-first like Ramp/Brex vs. FX-first like Wise/Airwallex) allow multiple multi-billion-dollar leaders to coexist alongside specialized open-source infrastructure.
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## 🚀 SaaS/Hosted Platforms
 
 | Platform | Description | Starting Pricing | Free Tier / Trial Limits | Valuation / Revenue |
 | --- | --- | --- | --- | --- |
@@ -57,145 +54,66 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
+Sorted by GitHub star count (descending):
 
-
-- **[Apache Fineract](https://github.com)**  
-
-  Enterprise-grade open-source core banking platform supporting multi-currency wallet accounts, debit card account linkages, real-time balance holds, and double-entry ledgers.
-
-
-
-- **[Blnk (Blnk Finance)](https://github.com)**  
-
-  Open-source financial ledger database engineered for fintechs to track multi-currency contractor wallets, card authorization holds, settlements, and reconciliations.
-
-
-
-- **[Formance Ledger (Numary)](https://github.com)**  
-
-  Programmable open-source double-entry financial ledger and payment orchestration engine ideal for modeling virtual card balances, FX conversions, and multi-party payouts.
-
-
-
-- **[TigerBeetle](https://github.com)**  
-
-  Ultra-high-throughput distributed financial accounting database built in Zig to process millions of real-time debit card authorizations and ledger transfers per second.
-
-
-
-- **[Midaz (Lerian Studio)](https://github.com)**  
-
-  Cloud-native, open-source multi-currency core ledger platform designed for modern card issuing, digital wallets, and cross-border contractor disbursement rails.
-
-
-
-- **[Mifos X](https://github.com)**  
-
-  Open-source digital financial services platform built on Apache Fineract providing client account management, card transaction APIs, and multi-currency accounting.
-
-
-
-- **[Mojaloop](https://github.com)**  
-
-  Open-source real-time clearing and settlement switch connecting digital financial providers for instant cross-border and interoperable wallet-to-card funding.
-
-
-
-- **[jPOS](https://github.com)**  
-
-  Battle-tested open-source Java framework implementing the ISO 8583 financial transaction messaging standard used globally to authorize and route debit/credit card swipes.
-
-
-
-- **[Moov ISO 8583 (`iso8583`)](https://github.com)**  
-
-  Production-ready Go library for packing, unpacking, and validating ISO 8583 card authorization and clearing messages in modern cloud-native card-issuing stacks.
-
-
-
-- **[Hyperswitch (Juspay)](https://github.com)**  
-
-  Open-source Rust-based payment switch and orchestration engine unifying card processing, multi-currency routing, vaulting, and global payout workflows.
-
-
-
-- **[Kill Bill](https://github.com)**  
-
-  Open-source billing and payment orchestration platform supporting multi-currency account balances, recurring contractor payouts, and payment gateway plugins.
-
-
-
-- **[Expensify / NewDot (App)](https://github.com)**  
-
-  Open-source cross-platform expense and card spend management client enabling real-time receipt scanning, virtual card reconciliation, and contractor reimbursement workflows.
-
-
-
-- **[Bigcapital](https://github.com)**  
-
-  Open-source core accounting and financial automation suite capable of ingesting multi-currency card feeds, categorizing contractor expenses, and reconciling bank statements.
-
-
-
-- **[ERPNext](https://github.com)**  
-
-  Full-featured open-source ERP supporting multi-currency corporate card reconciliation, contractor expense claims, automated FX gain/loss entries, and general ledger reporting.
-
-
-
-- **[Akaunting](https://github.com)**  
-
-  Self-hosted open-source accounting platform with multi-currency wallets, bank/card feed imports, and contractor vendor payment tracking.
-
-
-
-- **[Actual Budget](https://github.com)**  
-
-  Local-first, open-source personal and contractor envelope budgeting system supporting multi-account card tracking, automated rules, and bank sync integrations.
-
-
-
-- **[Firefly III](https://github.com)**  
-
-  Self-hosted open-source financial manager featuring multi-currency accounts, virtual card rules, automated transaction tagging, and audit-ready reporting.
-
-
-
-- **[Maybe Finance](https://github.com)**  
-
-  Modern open-source wealth and cash-flow management application tracking multi-currency accounts, debit/credit card spending, and real-time exchange rates.
-
-
-
-- **[Open-Source Virtual Card Issuer (`card-issuing-demo` / Stripe Issuing Reference)](https://github.com)**  
-
-  Reference open-source full-stack application demonstrating programmatic virtual/physical card creation, JIT (Just-In-Time) authorization webhooks, and treasury funding.
-
-
-
-- **[Odoo Community Edition (Expenses & Accounting)](https://github.com)**  
-
+- **[Odoo Community Edition](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source business suite automating contractor card receipt OCR, multi-currency expense approvals, and general ledger journal postings.
 
+- **[Maybe Finance](https://github.com/maybe-finance/maybe)** [![GitHub stars](https://img.shields.io/github/stars/maybe-finance/maybe?style=social&color=white)](https://github.com/maybe-finance/maybe/stargazers)  
+  Modern open-source wealth and cash-flow management application tracking multi-currency accounts, debit/credit card spending, and real-time exchange rates.
 
+- **[Hyperswitch (Juspay)](https://github.com/juspay/hyperswitch)** [![GitHub stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers)  
+  Open-source Rust-based payment switch and orchestration engine unifying card processing, multi-currency routing, vaulting, and global payout workflows.
 
-### Additional Strong Open-Source Options
+- **[ERPNext](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+  Full-featured open-source ERP supporting multi-currency corporate card reconciliation, contractor expense claims, automated FX gain/loss entries, and general ledger reporting.
 
+- **[Actual Budget](https://github.com/actualbudget/actual)** [![GitHub stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers)  
+  Local-first, open-source personal and contractor envelope budgeting system supporting multi-account card tracking, automated rules, and bank sync integrations.
 
+- **[Firefly III](https://github.com/firefly-iii/firefly-iii)** [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers)  
+  Self-hosted open-source financial manager featuring multi-currency accounts, virtual card rules, automated transaction tagging, and audit-ready reporting.
 
-- **[OpenPayments & Interledger (Rafiki)](https://github.com)** for open-protocol cross-border wallet addressing and instant multi-currency micro-payouts.
+- **[TigerBeetle](https://github.com/tigerbeetle/tigerbeetle)** [![GitHub stars](https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white)](https://github.com/tigerbeetle/tigerbeetle/stargazers)  
+  Ultra-high-throughput distributed financial accounting database built in Zig to process millions of real-time debit card authorizations and ledger transfers per second.
 
-- **[Stellar / Circle CCTP & Gnosis Pay Open Tooling](https://github.com)** for self-custodial stablecoin-to-Visa/Mastercard debit card settlement bridges for global contractors.
+- **[Lago](https://github.com/getlago/lago)** [![GitHub stars](https://img.shields.io/github/stars/getlago/lago?style=social&color=white)](https://github.com/getlago/lago/stargazers)  
+  Open-source usage-based metering and automated contractor billing/credit-note generation engine.
 
-- **[ISO 8583 Simulators & EMV Cryptogram Tools](https://github.com)** for testing card authorization flows, PIN blocks, and POS/ATM clearing messages locally.
+- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+  Self-hosted open-source accounting platform with multi-currency wallets, bank/card feed imports, and contractor vendor payment tracking.
 
-- **[Lago](https://github.com)** for open-source usage-based metering and automated contractor billing/credit-note generation.
+- **[Kill Bill](https://github.com/killbill/killbill)** [![GitHub stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
+  Open-source billing and payment orchestration platform supporting multi-currency account balances, recurring contractor payouts, and payment gateway plugins.
 
-- Many community **Plaid / Salt Edge / GoCardless Open Banking connectors** for automated multi-currency card and bank statement synchronization.
+- **[Expensify / NewDot (App)](https://github.com/Expensify/App)** [![GitHub stars](https://img.shields.io/github/stars/Expensify/App?style=social&color=white)](https://github.com/Expensify/App/stargazers)  
+  Open-source cross-platform expense and card spend management client enabling real-time receipt scanning, virtual card reconciliation, and contractor reimbursement workflows.
 
+- **[Bigcapital](https://github.com/bigcapitalhq/bigcapital)** [![GitHub stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers)  
+  Open-source core accounting and financial automation suite capable of ingesting multi-currency card feeds, categorizing contractor expenses, and reconciling bank statements.
 
+- **[Apache Fineract](https://github.com/apache/fineract)** [![GitHub stars](https://img.shields.io/github/stars/apache/fineract?style=social&color=white)](https://github.com/apache/fineract/stargazers)  
+  Enterprise-grade open-source core banking platform supporting multi-currency wallet accounts, debit card account linkages, real-time balance holds, and double-entry ledgers.
+
+- **[Formance Ledger (Numary)](https://github.com/formancehq/ledger)** [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers)  
+  Programmable open-source double-entry financial ledger and payment orchestration engine ideal for modeling virtual card balances, FX conversions, and multi-party payouts.
+
+- **[jPOS](https://github.com/jpos/jPOS)** [![GitHub stars](https://img.shields.io/github/stars/jpos/jPOS?style=social&color=white)](https://github.com/jpos/jPOS/stargazers)  
+  Battle-tested open-source Java framework implementing the ISO 8583 financial transaction messaging standard used globally to authorize and route debit/credit card swipes.
+
+- **[Blnk (Blnk Finance)](https://github.com/blnkfinance/blnk)** [![GitHub stars](https://img.shields.io/github/stars/blnkfinance/blnk?style=social&color=white)](https://github.com/blnkfinance/blnk/stargazers)  
+  Open-source financial ledger database engineered for fintechs to track multi-currency contractor wallets, card authorization holds, settlements, and reconciliations.
+
+- **[Moov ISO 8583 (`iso8583`)](https://github.com/moov-io/iso8583)** [![GitHub stars](https://img.shields.io/github/stars/moov-io/iso8583?style=social&color=white)](https://github.com/moov-io/iso8583/stargazers)  
+  Production-ready Go library for packing, unpacking, and validating ISO 8583 card authorization and clearing messages in modern cloud-native card-issuing stacks.
+
+- **[OpenPayments & Interledger (Rafiki)](https://github.com/interledger/rafiki)** [![GitHub stars](https://img.shields.io/github/stars/interledger/rafiki?style=social&color=white)](https://github.com/interledger/rafiki/stargazers)  
+  Open-protocol cross-border wallet addressing and instant multi-currency micro-payouts infrastructure.
+
+- **[Mojaloop](https://github.com/mojaloop/mojaloop)** [![GitHub stars](https://img.shields.io/github/stars/mojaloop/mojaloop?style=social&color=white)](https://github.com/mojaloop/mojaloop/stargazers)  
+  Open-source real-time clearing and settlement switch connecting digital financial providers for instant cross-border and interoperable wallet-to-card funding.
 
 **Frameworks for building custom systems**: Combine **Blnk** or **Apache Fineract** (real-time multi-currency double-entry ledger) with **Moov ISO 8583 / jPOS** (card authorization switch), **Hyperswitch** (payment routing), and **ERPNext** or **Expensify NewDot** for a complete, auditable global contractor card and spend platform.
 
