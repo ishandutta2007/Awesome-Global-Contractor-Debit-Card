@@ -119,14 +119,21 @@ Sorted by GitHub star count (descending):
 
 
 
-## How to Contribute
-
-
+## 🤝 How to Contribute
 
 1. Fork the repo.
-
 2. Add/edit entries in `README.md` (follow existing format).
-
 3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-
 4. Submit PR with a short explanation.
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Global-Contractor-Debit-Card&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Global-Contractor-Debit-Card&type=date&legend=top-left)
+
+## ☕ Support
+
+Thank you for checking out **Awesome Global Contractor Debit Card**! If you found this curated list helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new projects
+- 📢 **Sharing** it with your team or community
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
