@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Deel Card](https://deel.com)**  
-
-  Global virtual and physical debit card allowing international contractors to spend their Deel earnings directly in USD or EUR worldwide without slow bank wire delays.
-
-
-
-- **[Wise Business](https://wise.com)**  
-
-  Multi-currency business account and debit card offering mid-market exchange rates, local bank details in multiple currencies, and team spend controls across 150+ countries.
-
-
-
-- **[Payoneer Commercial Mastercard](https://payoneer.com)**  
-
-  Cross-border payment platform providing physical and virtual USD/EUR/GBP debit cards linked directly to multi-currency contractor balances for global ATM and POS spending.
-
-
-
-- **[Airwallex Borderless Cards](https://airwallex.com)**  
-
-  Multi-currency virtual and physical corporate cards enabling instant issuance to global contractors with zero international transaction fees and automated expense rules.
-
-
-
-- **[Revolut Business](https://revolut.com)**  
-
-  Global financial super-app providing multi-currency corporate debit cards, real-time FX conversion, per-card spend limits, and automated receipt capture.
-
-
-
-- **[Mercury](https://mercury.com)**  
-
-  Digital banking platform offering virtual and physical debit and credit cards with granular merchant locks, automated approval workflows, and API-driven card management.
-
-
-
-- **[Brex](https://brex.com)**  
-
-  Global corporate card and spend management platform supporting local-currency card issuance in 50+ countries, dynamic policy enforcement, and real-time ERP sync.
-
-
-
-- **[Ramp](https://ramp.com)**  
-
-  Finance automation platform offering unlimited virtual and physical cards with programmatic spend limits, automatic vendor blocking, and AI-powered receipt matching.
-
-
-
-- **[Rippling Corporate Cards](https://rippling.com)**  
-
-  HRIS-connected corporate card suite automatically issuing, updating, and revoking contractor and employee cards based on global onboarding, role, and offboarding events.
-
-
-
-- **[Gusto Debit Card (Gusto Cash Account)](https://gusto.com)**  
-
-  Integrated payroll and contractor banking card enabling workers to access earned funds quickly with zero overdraft fees and nationwide ATM access.
+| Platform | Description | Starting Pricing | Free Tier / Trial Limits | Valuation / Revenue |
+| --- | --- | --- | --- | --- |
+| **[Revolut Business](https://revolut.com)** | Global financial super-app providing multi-currency corporate debit cards, real-time FX conversion, per-card spend limits, and automated receipt capture. | Starts at **$10/month** (Basic); Grow plan at **$30–$35/month** | **No permanent free tier** for business accounts (consumer Standard is free); entry-level Basic plan requires a monthly subscription. | **$115B** valuation ($6.0B FY2025 revenue) |
+| **[Ramp](https://ramp.com)** | Finance automation platform offering unlimited virtual and physical cards with programmatic spend limits, automatic vendor blocking, and AI-powered receipt matching. | **$0/user/month** (Free tier); Ramp Plus starts at **$15/user/month** + custom platform fee | **Free forever** for unlimited virtual/physical cards, core expense management, basic QuickBooks/Xero sync, and standard bill pay. | **$78B** valuation (~$2.5B ARR) |
+| **[Deel Card](https://deel.com)** | Global virtual and physical debit card allowing international contractors to spend their Deel earnings directly in USD or EUR worldwide without slow bank wire delays. | Contractor Management starts at **$49/contractor/month**; **$5** per extra virtual card, **$10** per physical card | **Free forever** for contractors to receive payouts and get **1st virtual card** (Deel HR Core is free for up to 200 employees). | **$17.3B** valuation ($1.4B–$1.5B ARR) |
+| **[Rippling Corporate Cards](https://rippling.com)** | HRIS-connected corporate card suite automatically issuing, updating, and revoking contractor and employee cards based on global onboarding, role, and offboarding events. | Corporate Cards start at **$8/employee/month** + **$35/month** base platform fee | **No free tier** and no self-serve free trial; requires custom sales quote. | **$16.8B** valuation ($1B+ ARR) |
+| **[Wise Business](https://wise.com)** | Multi-currency business account and debit card offering mid-market exchange rates, local bank details in multiple currencies, and team spend controls across 150+ countries. | **$0/month**; one-time setup fee (~**$31 USD / £50**) for local account details; **0.2%–0.4%+** FX fee | **Free forever** to hold 40+ currencies, get 1st primary card, and **£200–$250/month** free ATM withdrawals (extra team cards ~$5 each). | **~$11B** market cap ($2.7B–$2.9B LTM revenue) |
+| **[Airwallex Borderless Cards](https://airwallex.com)** | Multi-currency virtual and physical corporate cards enabling instant issuance to global contractors with zero international transaction fees and automated expense rules. | **$0/month** (Explore plan); Grow/Accelerate tiers start around **~$30/month**; **0.4%–0.5%** FX markup | **Free forever** (Explore) with **unlimited virtual multi-currency cards**, $0 international transaction fees, and 20+ currency accounts. | **$11B** valuation ($1.3B–$1.5B ARR) |
+| **[Gusto Debit Card (Gusto Cash Account)](https://gusto.com)** | Integrated payroll and contractor banking card enabling workers to access earned funds quickly with zero overdraft fees and nationwide ATM access. | Core payroll plans start at **$40/month + $6/person/month** (international contractor payouts via flat per-payment fees) | **No permanent free tier** for active payroll; **free account setup & sandbox exploration** until you run your first payroll. | **$9.3B** valuation ($1B+ TTM revenue) |
+| **[Mercury](https://mercury.com)** | Digital banking platform offering virtual and physical debit and credit cards with granular merchant locks, automated approval workflows, and API-driven card management. | **$0/month** (Standard); paid workflow plans start at **$35/month** | **Free forever** for core checking/savings, virtual & physical debit cards, $0 minimum balance, and free domestic ACH/wires. | **$5.2B** valuation (~$1B ARR) |
+| **[Brex](https://brex.com)** | Global corporate card and spend management platform supporting local-currency card issuance in 50+ countries, dynamic policy enforcement, and real-time ERP sync. | **$0/month** (Essentials); Premium starts at **$12/user/month** | **Free forever** (Essentials) with no annual card fee, expense tracking, bill pay, and QuickBooks/Xero integrations. | **$5.15B** acquisition ($700M ARR) |
+| **[Payoneer Commercial Mastercard](https://payoneer.com)** | Cross-border payment platform providing physical and virtual USD/EUR/GBP debit cards linked directly to multi-currency contractor balances for global ATM and POS spending. | **$29.95/year** per card; **$29.95/year** account fee; up to **3.5%** cross-currency fee | **$29.95/year** account fee is **waived** if you receive **$2,000+ USD** (up to $6,000 in some regions) within 12 months. | **~$2.75B** market cap ($1.05B FY2025 revenue) |
 
 
 
