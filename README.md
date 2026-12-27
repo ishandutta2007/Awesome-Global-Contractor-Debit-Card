@@ -56,63 +56,63 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
-- **[Odoo Community Edition](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo Community Edition](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source business suite automating contractor card receipt OCR, multi-currency expense approvals, and general ledger journal postings.
 
-- **[Maybe Finance](https://github.com/maybe-finance/maybe)** [![GitHub stars](https://img.shields.io/github/stars/maybe-finance/maybe?style=social&color=white)](https://github.com/maybe-finance/maybe/stargazers)  
+- **[Maybe Finance](https://github.com/maybe-finance/maybe)** [![GitHub_Stars](https://img.shields.io/github/stars/maybe-finance/maybe?style=social&color=white)](https://github.com/maybe-finance/maybe/stargazers)  
   Modern open-source wealth and cash-flow management application tracking multi-currency accounts, debit/credit card spending, and real-time exchange rates.
 
-- **[Hyperswitch (Juspay)](https://github.com/juspay/hyperswitch)** [![GitHub stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers)  
+- **[Hyperswitch (Juspay)](https://github.com/juspay/hyperswitch)** [![GitHub_Stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers)  
   Open-source Rust-based payment switch and orchestration engine unifying card processing, multi-currency routing, vaulting, and global payout workflows.
 
-- **[ERPNext](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   Full-featured open-source ERP supporting multi-currency corporate card reconciliation, contractor expense claims, automated FX gain/loss entries, and general ledger reporting.
 
-- **[Actual Budget](https://github.com/actualbudget/actual)** [![GitHub stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers)  
+- **[Actual Budget](https://github.com/actualbudget/actual)** [![GitHub_Stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers)  
   Local-first, open-source personal and contractor envelope budgeting system supporting multi-account card tracking, automated rules, and bank sync integrations.
 
-- **[Firefly III](https://github.com/firefly-iii/firefly-iii)** [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers)  
+- **[Firefly III](https://github.com/firefly-iii/firefly-iii)** [![GitHub_Stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers)  
   Self-hosted open-source financial manager featuring multi-currency accounts, virtual card rules, automated transaction tagging, and audit-ready reporting.
 
-- **[TigerBeetle](https://github.com/tigerbeetle/tigerbeetle)** [![GitHub stars](https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white)](https://github.com/tigerbeetle/tigerbeetle/stargazers)  
+- **[TigerBeetle](https://github.com/tigerbeetle/tigerbeetle)** [![GitHub_Stars](https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white)](https://github.com/tigerbeetle/tigerbeetle/stargazers)  
   Ultra-high-throughput distributed financial accounting database built in Zig to process millions of real-time debit card authorizations and ledger transfers per second.
 
-- **[Lago](https://github.com/getlago/lago)** [![GitHub stars](https://img.shields.io/github/stars/getlago/lago?style=social&color=white)](https://github.com/getlago/lago/stargazers)  
+- **[Lago](https://github.com/getlago/lago)** [![GitHub_Stars](https://img.shields.io/github/stars/getlago/lago?style=social&color=white)](https://github.com/getlago/lago/stargazers)  
   Open-source usage-based metering and automated contractor billing/credit-note generation engine.
 
-- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub_Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
   Self-hosted open-source accounting platform with multi-currency wallets, bank/card feed imports, and contractor vendor payment tracking.
 
-- **[Kill Bill](https://github.com/killbill/killbill)** [![GitHub stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
+- **[Kill Bill](https://github.com/killbill/killbill)** [![GitHub_Stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
   Open-source billing and payment orchestration platform supporting multi-currency account balances, recurring contractor payouts, and payment gateway plugins.
 
-- **[Expensify / NewDot (App)](https://github.com/Expensify/App)** [![GitHub stars](https://img.shields.io/github/stars/Expensify/App?style=social&color=white)](https://github.com/Expensify/App/stargazers)  
+- **[Expensify / NewDot (App)](https://github.com/Expensify/App)** [![GitHub_Stars](https://img.shields.io/github/stars/Expensify/App?style=social&color=white)](https://github.com/Expensify/App/stargazers)  
   Open-source cross-platform expense and card spend management client enabling real-time receipt scanning, virtual card reconciliation, and contractor reimbursement workflows.
 
-- **[Bigcapital](https://github.com/bigcapitalhq/bigcapital)** [![GitHub stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers)  
+- **[Bigcapital](https://github.com/bigcapitalhq/bigcapital)** [![GitHub_Stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers)  
   Open-source core accounting and financial automation suite capable of ingesting multi-currency card feeds, categorizing contractor expenses, and reconciling bank statements.
 
-- **[Apache Fineract](https://github.com/apache/fineract)** [![GitHub stars](https://img.shields.io/github/stars/apache/fineract?style=social&color=white)](https://github.com/apache/fineract/stargazers)  
+- **[Apache Fineract](https://github.com/apache/fineract)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/fineract?style=social&color=white)](https://github.com/apache/fineract/stargazers)  
   Enterprise-grade open-source core banking platform supporting multi-currency wallet accounts, debit card account linkages, real-time balance holds, and double-entry ledgers.
 
-- **[Formance Ledger (Numary)](https://github.com/formancehq/ledger)** [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers)  
+- **[Formance Ledger (Numary)](https://github.com/formancehq/ledger)** [![GitHub_Stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers)  
   Programmable open-source double-entry financial ledger and payment orchestration engine ideal for modeling virtual card balances, FX conversions, and multi-party payouts.
 
-- **[jPOS](https://github.com/jpos/jPOS)** [![GitHub stars](https://img.shields.io/github/stars/jpos/jPOS?style=social&color=white)](https://github.com/jpos/jPOS/stargazers)  
+- **[jPOS](https://github.com/jpos/jPOS)** [![GitHub_Stars](https://img.shields.io/github/stars/jpos/jPOS?style=social&color=white)](https://github.com/jpos/jPOS/stargazers)  
   Battle-tested open-source Java framework implementing the ISO 8583 financial transaction messaging standard used globally to authorize and route debit/credit card swipes.
 
-- **[Blnk (Blnk Finance)](https://github.com/blnkfinance/blnk)** [![GitHub stars](https://img.shields.io/github/stars/blnkfinance/blnk?style=social&color=white)](https://github.com/blnkfinance/blnk/stargazers)  
+- **[Blnk (Blnk Finance)](https://github.com/blnkfinance/blnk)** [![GitHub_Stars](https://img.shields.io/github/stars/blnkfinance/blnk?style=social&color=white)](https://github.com/blnkfinance/blnk/stargazers)  
   Open-source financial ledger database engineered for fintechs to track multi-currency contractor wallets, card authorization holds, settlements, and reconciliations.
 
-- **[Moov ISO 8583 (`iso8583`)](https://github.com/moov-io/iso8583)** [![GitHub stars](https://img.shields.io/github/stars/moov-io/iso8583?style=social&color=white)](https://github.com/moov-io/iso8583/stargazers)  
+- **[Moov ISO 8583 (`iso8583`)](https://github.com/moov-io/iso8583)** [![GitHub_Stars](https://img.shields.io/github/stars/moov-io/iso8583?style=social&color=white)](https://github.com/moov-io/iso8583/stargazers)  
   Production-ready Go library for packing, unpacking, and validating ISO 8583 card authorization and clearing messages in modern cloud-native card-issuing stacks.
 
-- **[OpenPayments & Interledger (Rafiki)](https://github.com/interledger/rafiki)** [![GitHub stars](https://img.shields.io/github/stars/interledger/rafiki?style=social&color=white)](https://github.com/interledger/rafiki/stargazers)  
+- **[OpenPayments & Interledger (Rafiki)](https://github.com/interledger/rafiki)** [![GitHub_Stars](https://img.shields.io/github/stars/interledger/rafiki?style=social&color=white)](https://github.com/interledger/rafiki/stargazers)  
   Open-protocol cross-border wallet addressing and instant multi-currency micro-payouts infrastructure.
 
-- **[Mojaloop](https://github.com/mojaloop/mojaloop)** [![GitHub stars](https://img.shields.io/github/stars/mojaloop/mojaloop?style=social&color=white)](https://github.com/mojaloop/mojaloop/stargazers)  
+- **[Mojaloop](https://github.com/mojaloop/mojaloop)** [![GitHub_Stars](https://img.shields.io/github/stars/mojaloop/mojaloop?style=social&color=white)](https://github.com/mojaloop/mojaloop/stargazers)  
   Open-source real-time clearing and settlement switch connecting digital financial providers for instant cross-border and interoperable wallet-to-card funding.
 
 **Frameworks for building custom systems**: Combine **Blnk** or **Apache Fineract** (real-time multi-currency double-entry ledger) with **Moov ISO 8583 / jPOS** (card authorization switch), **Hyperswitch** (payment routing), and **ERPNext** or **Expensify NewDot** for a complete, auditable global contractor card and spend platform.
